@@ -1,0 +1,13 @@
+[project]
+name = "airbnb-dbt-snowflake"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "hapotansimbolon089-hash", email = "hapotansimbolon089@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dbt-core>=1.12.7",
+    "dbt-snowflake>=1.12.5",
+]
